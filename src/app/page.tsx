@@ -31,7 +31,7 @@ export default async function Home() {
         <div className="container hero__grid">
           <div className="fade-in">
             <p className="eyebrow" style={{ marginBottom: 20 }}>
-              A campus material exchange for design students
+              A campus material exchange for UPES design students
             </p>
             <h1>
               Make more.
@@ -39,7 +39,7 @@ export default async function Home() {
             </h1>
             <p className="hero__lede">
               OFF-CUT connects the foam board, card, acrylic, timber and fabric left over from one project with the student who
-              needs it for the next. Find it, reserve it, pick it up from the OFF-CUT Station.
+              needs it for the next, right here at UPES. Find it, reserve it, pick it up from the OFF-CUT Station.
             </p>
             <div className="hero__ctas">
               <Link href="/explore" className="btn btn--lg">
@@ -262,7 +262,7 @@ export default async function Home() {
             </div>
             <p className="lede">
               The loop only works if people put things back into it. You don’t need a lot — one half-sheet listed is one less
-              bought new.
+              bought new. Open to UPES students with a <span className="mono">@stu.upes.ac.in</span> email.
             </p>
           </div>
           <div className="grid-2">
@@ -284,7 +284,7 @@ export default async function Home() {
       {/* ── CTA ───────────────────────────────────────────────── */}
       <section className="cta-band" aria-labelledby="cta-title">
         <div className="container">
-          <p className="eyebrow" style={{ marginBottom: 16 }}>Join the OFF-CUT community</p>
+          <p className="eyebrow" style={{ marginBottom: 16 }}>Join the OFF-CUT community at UPES</p>
           <h2 id="cta-title">
             Make more.
             <br />
