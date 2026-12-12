@@ -13,6 +13,12 @@ export default function About() {
           Design studios run on sheet materials — foam board, card, MDF, acrylic, fabric. Projects rarely use a whole sheet, and the rest often ends up
           in a bin at the end of term while the next student buys the same thing new.
         </p>
+        <h2>Built for UPES</h2>
+        <p>
+          This OFF-CUT is set up for students of <strong>UPES</strong> (University of Petroleum and Energy Studies). Sign-up is limited to UPES student email
+          addresses (<span className="mono">@stu.upes.ac.in</span>), so every listing and every reservation comes from someone on the same campus.
+          It’s a student-built platform for UPES design students; it doesn’t claim an official university partnership or endorsement.
+        </p>
         <h2>What OFF-CUT does</h2>
         <p>
           OFF-CUT is a campus exchange for leftover making materials. Students list what they don’t need, others reserve it, and a staffed
